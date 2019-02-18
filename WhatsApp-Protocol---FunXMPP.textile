@@ -2,9 +2,9 @@ WhatsApp is a popular messenger for Android, iOS and other mobile devices. This 
 
 WhatsApp uses a protocol which is a slimmed-down version of XMPP. I won't explain the entire XMPP protocol (see RFC 6120, 6121 and 7622 for that), but it is a messaging protocol using XML as its syntax. A simple example of an XMPP message would be:
 
-> <message to="34123456789@s.whatsapp.net" type="text" id="message-1417651059-2" t="1417651059">
->    <body>Test</body>
-> </message>
+<message to="34123456789@s.whatsapp.net" type="text" id="message-1417651059-2" t="141765105  >
+ <body>Test</body>
+</message>
 But apparently the creators of WhatsApp thought this was too bloated and found a way to express XMPP messages using only a few bytes, which they called FunXMPP. Since WhatsApp is intended for mobile devices which often lack a good internet connection, it is logical they wanted as few overhead as possible. Using FunXMPP they achieved that, while still using a standard internet protocol.
 
 So how does FunXMPP accomplish this?
